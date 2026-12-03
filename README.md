@@ -3,7 +3,7 @@
 # 🚀 Persian OCR – Intelligent Persian Text Detection and Recognition System
 
 **Developed by:** Rozhan Agha Alizadeh 
-
+**LinkedIn:** [Rozhan Agha Alizadeh](www.linkedin.com/in/rozhan-agha-alizadeh-1b9911452)
 **Event:** Kibord AI Competition
 
 ---
