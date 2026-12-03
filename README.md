@@ -6,7 +6,7 @@
 
 **LinkedIn:** [Rozhan Agha Alizadeh](https://www.linkedin.com/in/rozhan-agha-alizadeh-1b9911452/)
 
-**Event:** Kibord AI Competition(https://kibordevents.com/)
+**Event:** [Kibord AI Competition](https://kibordevents.com/)
 
 ---
 
