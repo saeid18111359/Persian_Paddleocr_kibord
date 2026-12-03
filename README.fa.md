@@ -4,7 +4,7 @@
 
 **لینکدین:** [Rozhan Agha Alizadeh](https://www.linkedin.com/in/rozhan-agha-alizadeh-1b9911452/)
 
-[رویداد ملی کیبرد - آکادمی همراه اول](https://kibordevents.com/)
+[رویداد ملی کی‌بُرد - آکادمی همراه اول](https://kibordevents.com/)
 ---
 
 ## 📋 درباره پروژه
